@@ -38,6 +38,11 @@ Ex. Event response
 
 # Link ของ VDO
 
+https://youtu.be/zJgt-LULXjs
+
+# Link ของ Google play
+
+https://play.google.com/store/apps/details?id=kmitl.mobile.project.bawonsak58070074.tradeevent
 
 # Link ของ APK
 
